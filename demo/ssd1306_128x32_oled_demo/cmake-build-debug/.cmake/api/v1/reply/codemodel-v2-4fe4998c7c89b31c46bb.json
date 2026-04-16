@@ -1,0 +1,60 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.28"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ssd1306_128x32_oled_demo",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ssd1306_128x32_oled_demo.elf::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ssd1306_128x32_oled_demo.elf-Debug-4b0dbe95a85addae3b50.json",
+					"name" : "ssd1306_128x32_oled_demo.elf",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/04-Project/@STM32_library/STM32-HAL-IIC-OLED/demo/ssd1306_128x32_oled_demo/cmake-build-debug",
+		"source" : "D:/04-Project/@STM32_library/STM32-HAL-IIC-OLED/demo/ssd1306_128x32_oled_demo"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}
